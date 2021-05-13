@@ -30,8 +30,7 @@ The Application should:
 ![Activity Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01_ActivityDiagram.jpg)
 ## Design: UML Class Diagram (10 Marks)
 *The student should add a Class diagram of the completed App01 here*
-![App01 Class Diagram](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%20VS%20Class%20Diagram.jpg)
-This diagram was created in Visual Studio, but it is a feature that must be added during installation (Visual Studio Page).  The relationships (associations) must be added using the toolbox.  In doing that it adds more code to your classes.  Visual Paradigm is better.
+![App01 Class Diagram]()
 
 ## Console Testing: Screen Shots (16 Marks)
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/SS_MilesToFeet2.jpg)
@@ -46,7 +45,7 @@ This diagram was created in Visual Studio, but it is a feature that must be adde
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
 | 01 | Miles to Feet | miles = 1.0 | 5280 | 5280 | ok |
-| 02 | Miles to Feet | miles = 2.0 | 10560 |  | |
+| 02 | Miles to Feet | miles = 2.0 | 10560 |  | ok|
 | 03 | Feet to Miles | feet = 5280 | 1.0 |  | |
 | 04 | Feet to Miles | feet = 10560 | 2.0 |  | |
 | 05 | Miles to Metres | miles = 1.0 | 1609.34 |  | |
