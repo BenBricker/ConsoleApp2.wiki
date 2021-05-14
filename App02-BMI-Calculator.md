@@ -59,4 +59,4 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 2. Magic numbers in (weightStatus()) method.
 3. (selectBMIChoice()) method can only return metric or imperial, cannot return NOUNIT (could remove NOUNIT). 
 4. (selectBMIChoice()) method is too restrictive, could be a more general method that returns an integer.
-5. Improvement, Extension or limitation
+5. Implement a web version design.
