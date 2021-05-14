@@ -55,8 +55,8 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 *Alternatively one unit system could be tested using Black Box tests and the other using Unit Tests.  This must be shared if working as pair programmers*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
+1. Define an array for BMI boundaries to return weight status in (weightStatus()) method.
+2. Magic numbers in (weightStatus()) method.
+3. (selectBMIChoice()) method can only return metric or imperial, cannot return NOUNIT (could remove NOUNIT). 
+4. (selectBMIChoice()) method is too restrictive, could be a more general method that returns an integer.
 5. Improvement, Extension or limitation
