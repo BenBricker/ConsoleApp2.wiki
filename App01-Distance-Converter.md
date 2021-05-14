@@ -66,7 +66,7 @@ The Application should:
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
 1. More conversions(nautical miles, yards, km, lightyears).
-2. (selectChoice) method is too restrictive, it could be a more general method that returns an integer.  
-3. (displayChoice) method is too restrictive, it could pass in an array of options as an input parameter.
+2. (selectChoice()) method is too restrictive, it could be a more general method that returns an integer.  
+3. (displayChoice()) method is too restrictive, it could pass in an array of options as an input parameter.
 4. In program class, a try-catch exception could be put in if (convert.ToInt32(value)) fails due to non-integer input.
 5. Implement a web version design. 
