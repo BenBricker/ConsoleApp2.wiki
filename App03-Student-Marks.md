@@ -33,8 +33,8 @@ The first version of this application will allow a tutor to enter a single mark 
 *Unit testing screen shot to be inserted by the student*
 ## Evaluation (20 Marks)
 *The student should add five limitations or useful extensions that could be added to the application*
-1. Improvement, Extension or limitation
-2. Improvement, Extension or limitation
-3. Improvement, Extension or limitation
-4. Improvement, Extension or limitation
-5. Improvement, Extension or limitation
+1. Add a constructor to specify attributes.
+2. Investigate how to do a unit test for the (StudentMarks) class when private methods and attributes are used.
+3. Define an array for mark boundaries based on classification.
+4. Magic numbers should not be replaced by constants in the (getClassification()) method.
+5. Use floats for percentages in (calculateGradeProfile()) method.
